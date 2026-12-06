@@ -1,1 +1,23 @@
-x
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1a1030">
+<title>Lost Kingdoms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="fps"></div>
+<div id="ui-root">
+  <div id="screen-loading" class="screen show">
+    <div class="loading"><h1>LOST<br><span>KINGDOMS</span></h1><div class="lbar"><i id="load-bar"></i></div><p id="load-text">Cargando…</p></div>
+  </div>
+</div>
+<script src="/socket.io/socket.io.js" onerror="this.remove()"></script>
+<script src="game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

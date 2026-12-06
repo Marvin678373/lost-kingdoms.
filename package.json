@@ -1,0 +1,19 @@
+{
+  "name": "lost-kingdoms",
+  "version": "0.4.0",
+  "description": "LOST KINGDOMS - fangame 2D top-down con servidor multijugador autoritativo",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/test_multiplayer.js",
+    "build": "node tools/build_release.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true,
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
